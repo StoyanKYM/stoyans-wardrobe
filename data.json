@@ -1,47 +1,185 @@
 [
   {
-    "id": "nike-white-tshirt",
-    "title": "Nike White T-Shirt",
-    "description": "Classic white Nike tee with the Futura logo. Received as a gift, never worn. Placeholder text – will be replaced with the real description.",
+    "id": "obuvki-replay",
+    "title": "Обувки Replay от fanpoint",
+    "description": "Черни обувки на марката Replay от магазин fanpoint. Носени точно два пъти - веднъж на сватба и веднъж за интервю. Оригинална цена 99 евро. Идват с бележката, оригиналната кутия и торбичка. Продавам ги понеже са ми малки. Трябваха ми спешно и ми се стори че са ми удобни в магазина.",
+    "size": "43",
+    "price": "50 €",
+    "wornCount": 0,
+    "wornCountColor": "blue",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/obuvki-replay/1.jpg",
+      "./assets/pictures/obuvki-replay/2.jpg",
+      "./assets/pictures/obuvki-replay/3.jpg",
+      "./assets/pictures/obuvki-replay/4.jpg",
+      "./assets/pictures/obuvki-replay/5.jpg",
+      "./assets/pictures/obuvki-replay/6.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "teniska-nike-paris",
+    "title": "Тениска Nike",
+    "description": "Кафява тениска с къс ръкав Nike - Paris. С етикет. Оригинална цена 40 евро / 80 лева.",
     "size": "M",
+    "price": "20 €",
+    "wornCount": 0,
+    "wornCountColor": "blue",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/teniska-nike-paris/1.jpg",
+      "./assets/pictures/teniska-nike-paris/2.jpg",
+      "./assets/pictures/teniska-nike-paris/3.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "efekten-pantalon-cropp",
+    "title": "Ефектен Панталон от Cropp",
+    "description": "Панталон от Cropp. Loose Fit и прав крачол. Става да се носи с ботуши или по-bulky обувки. Носен много малко.",
+    "size": "M",
+    "price": "10 €",
+    "wornCount": 5,
+    "wornCountColor": "green",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/efekten-pantalon-cropp/1.jpg",
+      "./assets/pictures/efekten-pantalon-cropp/2.jpg",
+      "./assets/pictures/efekten-pantalon-cropp/3.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "cargo-pants-calliope",
+    "title": "Cargo Pants",
+    "description": "Черни карго панталони от Calliope. Водят се размер M, но бих казал че са между S-M.",
+    "size": "S-M",
+    "price": "5 €",
+    "wornCount": 15,
+    "wornCountColor": "orange",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/cargo-pants-calliope/1.jpg",
+      "./assets/pictures/cargo-pants-calliope/2.jpg",
+      "./assets/pictures/cargo-pants-calliope/3.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "kasi-pantaloni-zara-1",
+    "title": "Къси Панталони от Zara",
+    "description": "Къси Панталони от Zara. Носени само няколко пъти.",
+    "size": "M",
+    "price": "5 €",
+    "wornCount": 5,
+    "wornCountColor": "green",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/kasi-pantaloni-zara-1/1.jpg",
+      "./assets/pictures/kasi-pantaloni-zara-1/2.jpg",
+      "./assets/pictures/kasi-pantaloni-zara-1/3.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "kasi-pantaloni-zara-2",
+    "title": "Къси Панталони от Zara",
+    "description": "Къси Панталони от ZARA. Носени един сезон, но без забележки.",
+    "size": "M",
+    "price": "5 €",
+    "wornCount": "10+",
+    "wornCountColor": "orange",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/kasi-pantaloni-zara-2/1.jpg",
+      "./assets/pictures/kasi-pantaloni-zara-2/2.jpg",
+      "./assets/pictures/kasi-pantaloni-zara-2/3.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "teniska-savage-cat",
+    "title": "Тениска Savage Cat",
+    "description": "Тениска с къс ръкав и щампа на котка с ефектен текст “savage”. С етикет.",
+    "size": "L",
     "price": "5 €",
     "wornCount": 0,
     "wornCountColor": "blue",
     "isSold": false,
     "images": [
-      "./assets/pictures/nike-shirt/nike-white-front.png",
-      "./assets/pictures/nike-shirt/nike-white-back.png"
+      "./assets/pictures/teniska-savage-cat/1.jpg",
+      "./assets/pictures/teniska-savage-cat/2.jpg",
+      "./assets/pictures/teniska-savage-cat/3.jpg",
+      "./assets/pictures/teniska-savage-cat/4.jpg"
     ],
     "audio": "./assets/music/default-track/initial-track.mp3"
   },
   {
-    "id": "cargo-jeans",
-    "title": "Cargo Jeans",
-    "description": "Wide-fit camo cargo jeans with side pockets. Placeholder text – will be replaced with the real description.",
-    "size": "32",
-    "price": "15 €",
+    "id": "teniska-tummy-ache-survivor",
+    "title": "Тениска Tummy Ache Survivor",
+    "description": "Тениска с къс ръкав и щампа на котка с ефектен текст “tummy ache survivor”. С етикет.",
+    "size": "L",
+    "price": "5 €",
     "wornCount": 0,
     "wornCountColor": "blue",
     "isSold": false,
     "images": [
-      "./assets/pictures/jeans/cargo-jeans-front.png",
-      "./assets/pictures/jeans/cargo-jeans-back.png",
-      "./assets/pictures/jeans/cargo-jeans-right.png"
+      "./assets/pictures/teniska-tummy-ache-survivor/1.jpg",
+      "./assets/pictures/teniska-tummy-ache-survivor/2.jpg",
+      "./assets/pictures/teniska-tummy-ache-survivor/3.jpg",
+      "./assets/pictures/teniska-tummy-ache-survivor/4.jpg"
     ],
     "audio": "./assets/music/default-track/initial-track.mp3"
   },
   {
-    "id": "black-shoes",
-    "title": "Black Shoes",
-    "description": "Black leather shoes. Placeholder text – will be replaced with the real description.",
-    "size": "43",
-    "price": "30 €",
+    "id": "shapka-bershka",
+    "title": "Шапка от Bershka",
+    "description": "Ефектна шапка с бодли от Bershka. С етикет.",
+    "size": "M / One Size",
+    "price": "5 €",
+    "wornCount": 0,
+    "wornCountColor": "blue",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/shapka-bershka/1.jpg",
+      "./assets/pictures/shapka-bershka/2.jpg",
+      "./assets/pictures/shapka-bershka/3.jpg",
+      "./assets/pictures/shapka-bershka/4.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "vetrovka-jack-jones",
+    "title": "Ветровка Jack & Jones",
+    "description": "Ветровка Jack & Jones закупена от магазин за втора употреба дрехи. Носена два три пъти от мен.",
+    "size": "32 / S-M",
+    "price": "5 €",
+    "wornCount": "15+",
+    "wornCountColor": "orange",
+    "isSold": false,
+    "images": [
+      "./assets/pictures/vetrovka-jack-jones/1.jpg",
+      "./assets/pictures/vetrovka-jack-jones/2.jpg",
+      "./assets/pictures/vetrovka-jack-jones/3.jpg"
+    ],
+    "audio": "./assets/music/default-track/initial-track.mp3"
+  },
+  {
+    "id": "aksesoari-cropp",
+    "title": "Аксесоари от Cropp",
+    "description": "Аксесоари от Cropp.",
+    "size": "L",
+    "price": "3 € each / 5 € both",
     "wornCount": 0,
     "wornCountColor": "blue",
     "isSold": true,
     "images": [
-      "./assets/pictures/shoe/black-shoe-transparent-front.png",
-      "./assets/pictures/shoe/black-shoe-transparent-back.png"
+      "./assets/pictures/aksesoari-cropp/1.jpg",
+      "./assets/pictures/aksesoari-cropp/2.jpg",
+      "./assets/pictures/aksesoari-cropp/3.jpg",
+      "./assets/pictures/aksesoari-cropp/4.jpg",
+      "./assets/pictures/aksesoari-cropp/5.jpg"
     ],
     "audio": "./assets/music/default-track/initial-track.mp3"
   }

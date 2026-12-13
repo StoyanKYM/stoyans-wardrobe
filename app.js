@@ -6,7 +6,7 @@
    ========================================================== */
 
 // Your Instagram profile link — change it here, it updates the whole site.
-const INSTAGRAM_URL = "#";
+const INSTAGRAM_URL = "https://www.instagram.com/stoyannx/";
 
 // Short explanation shown next to the worn count, based on its color.
 const WORN_NOTES = {
